@@ -1,5 +1,5 @@
 x-rabbitmq-common: &rabbitmq-common
-  image: docker.io/library/rabbitmq:4.4.1-management
+  image: docker.io/library/rabbitmq:4.4.2-management
   restart: unless-stopped
   environment:
     RABBITMQ_DEFAULT_USER: "user"
